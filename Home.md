@@ -8,7 +8,8 @@ https://www.loom.com/share/1e910e46a9fd4c189a2a3bb26d1056bd?sid=5590171a-bd97-41
 
 ### Initial Zip
 
-- [give-cloudflare-turnstile.zip](https://github.com/user-attachments/files/17076921/give-cloudflare-turnstile.zip)
+- [give-cloudflare-turnstile.zip](https://github.com/user-attachments/files/17192072/give-cloudflare-turnstile.zip)
+
 
 ### Cloudflare instructions
 
@@ -18,9 +19,12 @@ https://www.loom.com/share/1e910e46a9fd4c189a2a3bb26d1056bd?sid=5590171a-bd97-41
 
 ### GiveWP Setup instructions
 
-Currently this is turned on programmatically:
+Currently you can turn this on programmatically or using settings:
 
-Add the following to a mu-plugin or functions file:
+Settings
+<img width="1512" alt="Screenshot 2024-09-30 at 11 02 28 AM" src="https://github.com/user-attachments/assets/1585af9c-12bf-4abf-950b-c6ab1d38923c">
+
+Or add the following to a mu-plugin or functions file:
 ```php
 add_filter('give_cloudflare_turnstile_enabled', '__return_true');
 ```

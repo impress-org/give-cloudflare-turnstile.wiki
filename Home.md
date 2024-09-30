@@ -29,8 +29,8 @@ Or add the following to a mu-plugin or functions file:
 add_filter('give_cloudflare_turnstile_enabled', '__return_true');
 ```
 
-Replace the following with your Cloudflare Turnstile Site Key and Secret Key:
-The current values are for testing purposes only.
+Replace the following API keys with your Cloudflare Turnstile Site Key and Secret Key to add in `wp-config.php`:
+(The current values are for testing purposes only.)
 
 You can also test out test keys:
 https://developers.cloudflare.com/turnstile/troubleshooting/testing/

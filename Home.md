@@ -19,12 +19,16 @@ https://www.loom.com/share/1e910e46a9fd4c189a2a3bb26d1056bd?sid=5590171a-bd97-41
 
 ### GiveWP Setup instructions
 
-Currently you can turn this on programmatically or using settings:
+**Settings**
 
-Settings
-<img width="1512" alt="Screenshot 2024-09-30 at 11 02 28 AM" src="https://github.com/user-attachments/assets/1585af9c-12bf-4abf-950b-c6ab1d38923c">
+<img width="1511" alt="Screenshot 2024-10-01 at 12 40 43 PM" src="https://github.com/user-attachments/assets/613bb782-d863-4966-9b15-9640f4d7a00c">
 
-Or add the following to a mu-plugin or functions file:
+
+***
+
+
+Alternatively, you can turn use programmatic settings:
+
 ```php
 add_filter('give_cloudflare_turnstile_enabled', '__return_true');
 ```

@@ -8,7 +8,8 @@ https://www.loom.com/share/1e910e46a9fd4c189a2a3bb26d1056bd?sid=5590171a-bd97-41
 
 ### Initial Zip
 
-- [give-cloudflare-turnstile.zip](https://github.com/user-attachments/files/17192072/give-cloudflare-turnstile.zip)
+(Generated 10/01/24)
+- https://github.com/impress-org/givewp-cloudflare-turnstile/actions/runs/11129764734
 
 
 ### Cloudflare instructions

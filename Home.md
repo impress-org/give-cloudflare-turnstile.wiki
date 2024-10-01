@@ -28,6 +28,14 @@ https://www.loom.com/share/1e910e46a9fd4c189a2a3bb26d1056bd?sid=5590171a-bd97-41
 ***
 
 
+Now, create a v3 form and you should see the widget before the submit button (unless it's in invisible mode)
+
+<img width="672" alt="Screenshot 2024-09-20 at 11 02 04 AM" src="https://github.com/user-attachments/assets/d874b1fc-fd24-464e-9e56-e68a1affbd7f">
+
+
+***
+
+
 Alternatively, you can turn use programmatic settings:
 
 ```php
@@ -44,7 +52,3 @@ https://developers.cloudflare.com/turnstile/troubleshooting/testing/
 define('GIVE_TURNSTILE_SITE_KEY', '0x4AAAAAAAkKVAClSfWgKKSy');
 define('GIVE_TURNSTILE_SECRET_KEY', '0x4AAAAAAAkKVKxbDHB4JJNJy-Laa1brdLM');
 ```
-
-Create a v3 form and you should see the widget before the submit button (unless it's in invisible mode)
-
-<img width="672" alt="Screenshot 2024-09-20 at 11 02 04 AM" src="https://github.com/user-attachments/assets/d874b1fc-fd24-464e-9e56-e68a1affbd7f">

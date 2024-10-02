@@ -19,7 +19,7 @@ https://www.loom.com/share/1e910e46a9fd4c189a2a3bb26d1056bd?sid=5590171a-bd97-41
 3. Copy the site key and the secret key to use in the GiveWP settings.
 
 
-<img width="1508" alt="Screenshot 2024-10-02 at 4 46 46 PM" src="https://github.com/user-attachments/assets/3404ef78-a0a9-4523-ae39-ee65a34a300e">
+<img width="1508" alt="Screenshot 2024-10-02 at 4 46 46 PM" src="https://github.com/user-attachments/assets/969d633d-8e65-43a9-8f0f-7d8b0ece93ba">
 
 
 ### GiveWP Setup instructions

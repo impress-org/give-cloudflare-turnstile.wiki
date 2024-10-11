@@ -9,7 +9,7 @@ https://www.loom.com/share/1e910e46a9fd4c189a2a3bb26d1056bd?sid=5590171a-bd97-41
 ### Initial Zip
 
 (Generated 10/11/24)
-- https://github.com/impress-org/givewp-cloudflare-turnstile/actions/runs/11293661482
+- https://github.com/impress-org/givewp-cloudflare-turnstile/actions/runs/11293661482/artifacts/2045547110
 
 
 ### Cloudflare instructions

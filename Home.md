@@ -19,7 +19,7 @@ https://www.loom.com/share/1e910e46a9fd4c189a2a3bb26d1056bd?sid=5590171a-bd97-41
 
 ### Cloudflare instructions
 
-1. Log in to your Cloudflare dashboard and select your account.
+1. Log in to your Cloudflare dashboard and select your account. (don't have one? that's okay its free so sign up!)
 2. Go to Turnstile and create a new Turnstile widget.
 3. Copy the site key and the secret key to use in the GiveWP settings.
 

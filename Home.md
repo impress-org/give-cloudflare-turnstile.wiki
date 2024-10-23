@@ -26,7 +26,8 @@ https://www.loom.com/share/1e910e46a9fd4c189a2a3bb26d1056bd?sid=5590171a-bd97-41
 
 **Settings**
 
-<img width="1511" alt="Screenshot 2024-10-01 at 12 40 43 PM" src="https://github.com/user-attachments/assets/613bb782-d863-4966-9b15-9640f4d7a00c">
+
+<img width="1512" alt="Screenshot 2024-10-23 at 4 02 21 PM" src="https://github.com/user-attachments/assets/fa52dd1c-8c17-401b-800a-7f4c62c01924">
 
 
 ***

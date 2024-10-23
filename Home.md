@@ -2,6 +2,11 @@
 
 Demo Video
 
+Plugin Setup Video
+https://www.loom.com/share/8c776b55d9374e9095ecb18bf8633fea?sid=7a54d3e6-0d79-4239-8d66-40493481cee5
+
+
+Initial Demo during Development
 https://www.loom.com/share/1e910e46a9fd4c189a2a3bb26d1056bd?sid=5590171a-bd97-41c9-ba65-654e57f95f1e
 
 # Testing
